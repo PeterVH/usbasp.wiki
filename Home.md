@@ -24,21 +24,20 @@ It still spans an area >128KB because the tale is fetched from memory at 128KB.
 ### Program an attiny841@8KHz
 
 ## Test report:
-Test                         | 1.06 alpha         | lc technology | baite
------------------------------|----------|----------|---------------|------
-                             |          | speed    |               |
------------------------------|----------|----------|---------------|------
+Test                         | 1.06   | 1.06         | lc technology firmware | baite firmware
+                             | Result | Probed clock | Result                 | Result  
+-----------------------------|--------|--------------|------------------------|------
 No target connected          | OK  
 Chaucer112K to 1284p@16MHz   | todo
 Chaucer112K to Mega          | todo
-LongStoryShort               | todo |              | FAIL          | FAIL 
+LongStoryShort               | todo |                | FAIL          | FAIL 
 Capacitive load on MOSI      | todo
 Program an attiny2313@12MHz  | todo
-Program an attiny2313@8MHz   | OK 0.46s | 1.5 MHz   | OK 0.69s      | OK 0.53s
-Program an attiny2313@1MHz   | OK 0.73s |93.75 KHz | OK 0.68s      | OK 0.58s
-Program an attiny2313@128KHz | OK 5.21s |16 KHz    | FAIL          | FAIL
+Program an attiny2313@8MHz   | OK (0.46s) | 1.5 MHz   | OK (0.69s)      | OK (0.53s)
+Program an attiny2313@1MHz   | OK (0.73s) |93.75 KHz  | OK (0.68s)      | OK (0.58s)
+Program an attiny2313@128KHz | OK (5.21s) |16 KHz     | FAIL          | FAIL
 Program an attiny2313@32KHz  | todo
-Program an attiny2313@16KHz  | OK 28.7s |1KHz     | FAIL          | FAIL
+Program an attiny2313@16KHz  | OK (28.7s) |1KHz       | FAIL          | FAIL
 Program an attiny85          | todo
 Program an attiny841         | todo
 
