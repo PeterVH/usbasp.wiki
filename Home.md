@@ -26,8 +26,8 @@ It still spans an area >128KB because the tale is fetched from memory at 128KB.
 ## Test report:
 Test                         | 1.06 Result   | 1.06    Probed Clock | LC Technology Result | Baite Result
 -----------------------------|--------|--------------|------------------------|------
-No target connected          | OK  
-Chaucer100K to 1284p@16MHz   | todo
+No target connected          | OK         | -         | OK              | OK           
+Chaucer100K to 1284p@16MHz   | OK (42.59s)| 1.5 MHz   | OK (52.91s)     | OK
 Chaucer100K to Mega          | OK (42.86s)| 1.5 MHz   | OK (53.25s)     | OK (69.21s) 
 LongStoryShort               | OK         | 1.5 MHz   | FAIL            | FAIL 
 Capacitive load on MOSI      | OK (5.21s) | 16 KHz    | FAIL            | FAIL 
