@@ -25,6 +25,7 @@ It still spans an area >128KB because the tale is fetched from memory at 128KB.
 
 ## Test report:
 Test                         | v1.06    | v1.06     | LC Technology | Baite
+-----------------------------|--------|--------------|------------------------|------
 Test                         | Result   | Probed Clock | Result | Result
 -----------------------------|--------|--------------|------------------------|------
 No target connected          | OK         | -         | OK              | OK           
