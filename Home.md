@@ -26,8 +26,8 @@ It still spans an area >128KB because the tale is fetched from memory at 128KB.
 ## Test report:
 Test                         | v1.06    | v1.06     | LC Technology | Baite
 -----------------------------|--------|--------------|------------------------|------
-Test                         | Result   | Probed Clock | Result | Result
------------------------------|--------|--------------|------------------------|------
+                             | Result   | Probed Clock | Result | Result
+
 No target connected          | OK         | -         | OK              | OK           
 Chaucer100K to 1284p@16MHz   | OK (42.59s)| 1.5 MHz   | OK (52.91s)     | OK (69.03s)
 Chaucer100K to Mega          | OK (42.86s)| 1.5 MHz   | OK (53.25s)     | OK (69.21s) 
