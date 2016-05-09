@@ -24,7 +24,8 @@ It still spans an area >128KB because the tale is fetched from memory at 128KB.
 ### Program an attiny841@8KHz
 
 ## Test report:
-Test                         | 1.06 Result   | 1.06    Probed Clock | LC Technology Result | Baite Result
+Test                         | v1.06    | v1.06     | LC Technology | Baite
+Test                         | Result   | Probed Clock | Result | Result
 -----------------------------|--------|--------------|------------------------|------
 No target connected          | OK         | -         | OK              | OK           
 Chaucer100K to 1284p@16MHz   | OK (42.59s)| 1.5 MHz   | OK (52.91s)     | OK (69.03s)
