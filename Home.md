@@ -24,19 +24,19 @@ It still spans an area >128KB because the tale is fetched from memory at 128KB.
 ### Program an attiny841@8KHz
 
 ## Test report:
-Test                         | 1.06 Result   | 1.06 Probed Clock | LC Technology Result | Baite Result
+Test                         | 1.06 Result   | 1.06    Probed Clock | LC Technology Result | Baite Result
 -----------------------------|--------|--------------|------------------------|------
 No target connected          | OK  
-Chaucer112K to 1284p@16MHz   | todo
-Chaucer112K to Mega          | todo
-LongStoryShort               | todo |                 | FAIL            | FAIL 
-Capacitive load on MOSI      | OK (5.21s) |16 KHz     | FAIL            | FAIL 
+Chaucer100K to 1284p@16MHz   | todo
+Chaucer100K to Mega          | OK (42.86s)| 1.5 MHz   | OK (53.25s)     | OK (69.21s) 
+LongStoryShort               | OK         | 1.5 MHz   | FAIL            | FAIL 
+Capacitive load on MOSI      | OK (5.21s) | 16 KHz    | FAIL            | FAIL 
 Program an attiny2313@12MHz  | todo
 Program an attiny2313@8MHz   | OK (0.46s) | 1.5 MHz   | OK (0.69s)      | OK (0.53s)
 Program an attiny2313@1MHz   | OK (0.73s) |93.75 KHz  | OK (0.68s)      | OK (0.58s)
 Program an attiny2313@128KHz | OK (5.21s) |16 KHz     | FAIL            | FAIL
 Program an attiny2313@32KHz  | todo
-Program an attiny2313@16KHz  | OK (28.7s) |1KHz       | FAIL            | FAIL
+Program an attiny2313@16KHz  | OK (28.7s) |1 KHz       | FAIL            | FAIL
 Program an attiny85          | todo
 Program an attiny841         | todo
 
