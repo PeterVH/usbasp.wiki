@@ -1,7 +1,7 @@
 Test suite for usbasp
 =====================
 A test suite has been defined to test our usbasp firmware.
-The usbasp firmware does not require a particular version of avrdude (v6.0.1 is what comes with the Arduino IDE at the time of this writing and that works ok). Nevertheless following tests were carried out with avrdude 6.3.
+The usbasp firmware does not require a particular version of avrdude (v6.0.1 is what comes with the Arduino IDE at the time of this writing and that works ok). Nevertheless, following tests were carried out with avrdude 6.3.
 
 Summary of software versions used:
 
@@ -49,7 +49,14 @@ This test was run with an attiny2313 clocked@8MHz! This is a (rare) case in whic
 
 ### Program an attiny841@8KHz
 
-## Test report:
+Test report:
+============
+The first column lists the result of the tests with usbasp v1.06.
+
+All tests were carried out with automatic clock probing in action (no use of the -B option nor JP3 to select a slow clock). The second column lists the clock speeds chosen by the clock probing routine.
+
+To give an idea of what has been improved and what already worked, the tests have also been carried out with the original firmware that came with two very popular devices on ebay. Their results are listed in the last two columns.
+
 Test                         | v1.06    | v1.06     | LC Technology | Baite
 -----------------------------|--------|--------------|------------------------|------
                              | Result   | Probed Clock | Result | Result
