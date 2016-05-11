@@ -10,12 +10,12 @@ Summary of software versions used:
 * Arduino IDE 1.6.8
 * ATTinyCore by Spence Konde v1.1.0
 * MightyCore by MCUdude v1.0.4 (for the 1284p)
-
+* Source code for the test sketches is borrowed from the <a href="https://github.com/PeterVH/ArduinoISP-Tests">ArduinoISP tests</a>
 
 ### Chaucer112K to 1284p@16MHz
 Tests flashing a large sketch (it is now trimmed to 100KB) into a atmega 1284p.
 This is a duration and performance test.
-The name of the sketch is explained here: <a href="https://petervanhoyweghen.wordpress.com/2015/07/21/arduinoisp-reliability-and-portability-improvements#chaucer">LINK TEXT HERE</a> 
+The name of the sketch is explained here: <a href="https://petervanhoyweghen.wordpress.com/2015/07/21/arduinoisp-reliability-and-portability-improvements#chaucer">What do Geoffrey Chaucer and all these knights have to do with it?</a> 
 
 ### Chaucer112K to Arduino Mega
 Same test, different target
