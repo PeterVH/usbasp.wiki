@@ -1,7 +1,7 @@
 Test suite for usbasp
 =====================
 A test suite has been defined to test our usbasp firmware.
-The firmware does not require a particular version of avrdude (v6.0.1 is what comes with the Arduino IDE at the time of this writing and that works ok). Nevertheless following tests were carried out with avrdude 6.3.
+The usbasp firmware does not require a particular version of avrdude (v6.0.1 is what comes with the Arduino IDE at the time of this writing and that works ok). Nevertheless following tests were carried out with avrdude 6.3.
 
 Summary of software versions used:
 
@@ -10,7 +10,7 @@ Summary of software versions used:
 * Arduino IDE 1.6.8
 * ATTinyCore by Spence Konde v1.1.0
 * MightyCore by MCUdude v1.0.4 (for the 1284p)
-* Source code for the test sketches is borrowed from the <a href="https://github.com/PeterVH/ArduinoISP-Tests">ArduinoISP tests</a>
+* Source code for the test sketches is borrowed from these <a href="https://github.com/PeterVH/ArduinoISP-Tests">ArduinoISP tests</a>.
 
 ### Chaucer112K to 1284p@16MHz
 Tests flashing a large sketch (it is now trimmed to 100KB) into a atmega 1284p.
@@ -18,7 +18,7 @@ This is a duration and performance test.
 The name of the sketch is explained here: <a href="https://petervanhoyweghen.wordpress.com/2015/07/21/arduinoisp-reliability-and-portability-improvements#chaucer">What do Geoffrey Chaucer and all these knights have to do with it?</a> 
 
 ### Chaucer112K to Arduino Mega
-Same test, different target
+Same test, different target.
 
 ### LongStoryShort (program above 128KB)
 Flashes a hex file that spans an area >128KB.
